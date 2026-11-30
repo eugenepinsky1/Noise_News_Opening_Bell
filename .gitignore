@@ -1,0 +1,3 @@
+# Alpaca market data: not redistributed; download with code/download_alpaca.py
+data_alpaca/
+results/alpaca_open_diff.csv
