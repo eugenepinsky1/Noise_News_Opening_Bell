@@ -1,0 +1,19 @@
+\begin{table}[H]
+\caption{\XRev{Internal consistency checks of the vendor data. Fund-days from the first trading day of each fund (or 4 September 2001) to 25 September 2026. Open (Close) outside range counts days on which the reported open (close) lies outside the reported low--high range; Non-positive counts days with a zero or negative price; Zero volume counts days without reported volume. Ex-dates is the number of dividend ex-dates. Mismatch counts ex-dates on which the dividend yield implied by the vendor's adjustment factor, $\left(P^{adj}_t/C_t\right)/\left(P^{adj}_{t-1}/C_{t-1}\right)$, differs from the reported cash dividend divided by the previous close by more than 1 bp; Unexplained counts non-dividend days on which the adjustment factor changes by more than 1 bp, which would indicate an unrecorded corporate action or a revision.}\label{tab:validation}}
+\begin{adjustwidth}{-\extralength}{0cm}
+\centering
+\color{RevisionMagenta}
+\small
+\begin{tabularx}{\fulllength}{lCCCCCCCC}
+\toprule
+ & & \multicolumn{2}{c}{\textbf{Outside range}} & & & \multicolumn{3}{c}{\textbf{Dividend adjustment}}\\
+\cmidrule(lr){3-4}\cmidrule(lr){7-9}
+\textbf{Family} & \textbf{Fund-days} & \textbf{Open} & \textbf{Close} & \textbf{Non-positive} & \textbf{Zero volume} & \textbf{Ex-dates} & \textbf{Mismatch} & \textbf{Unexplained}\\
+\midrule
+iShares (18 funds) & 113,436 & 0 & 0 & 0 & 22 & 1,841 & 5 & 0 \\
+Vanguard (15 funds) & 60,486 & 0 & 0 & 0 & 414 & 727 & 46 & 0 \\
+SPDR (8 funds) & 48,306 & 0 & 0 & 0 & 369 & 763 & 25 & 0 \\
+\bottomrule
+\end{tabularx}
+\end{adjustwidth}
+\end{table}

@@ -1,0 +1,29 @@
+\begin{table}[H]
+\caption{\YRev{Two estimates of the efficient overnight variance. Under the measurement model, the variance of the overnight spread net of opening and closing noise, $\widehat{\operatorname{Var}}(n_A) - \hat\sigma^2_e - \hat\sigma^2_u$ (Fully corrected), and the cross-family covariance $\widehat{\operatorname{Cov}}(n_A, \bar n_B)$ (Cross) both estimate $\operatorname{Var}(n^*_A)$, whether or not the errors of different funds are correlated (Appendix~\ref{app:proofs}), so their ratio should be one. $\hat\sigma^2_e = \widehat{\operatorname{Cov}}(n_{A,t}, \bar d_{B,t} - d_{A,t})$ and $\hat\sigma^2_u = \widehat{\operatorname{Cov}}(d_{A,t-1}, \bar n_{B,t} - n_{A,t})$; moments in squared bps. $t$ is the Newey--West (10 lags) $t$-statistic of the difference between the two estimates, computed from the time series of the corresponding cross-products. The remaining columns repeat the ratio and the test in 2011--2015 and in 2021 to 25 September 2026; results with spreads winsorized at the 0.5th and 99.5th percentiles are in the replication package. Significance from Newey--West ($10$ lags) $t$-statistics: $^{*}$ 10\%, $^{**}$ 5\%, $^{***}$ 1\%. Sample: 3 January 2011 to 25 September 2026, excluding 24 August 2015.}\label{tab:overid}}
+\begin{adjustwidth}{-\extralength}{0cm}
+\centering
+\color{RevisionBlue}
+\footnotesize
+\begin{tabularx}{\fulllength}{lCCCCCCCCCCC}
+\toprule
+ & & & & \multicolumn{2}{c}{\textbf{Efficient variance}} & \multicolumn{2}{c}{\textbf{Full sample}} & \multicolumn{2}{c}{\textbf{2011--2015}} & \multicolumn{2}{c}{\textbf{2021--2026}}\\
+\cmidrule(lr){5-6}\cmidrule(lr){7-8}\cmidrule(lr){9-10}\cmidrule(lr){11-12}
+\textbf{Spread} & $\boldsymbol{\widehat{\operatorname{Var}}(n_A)}$ & $\boldsymbol{\hat\sigma^2_e}$ & $\boldsymbol{\hat\sigma^2_u}$ & \textbf{Fully corr.} & \textbf{Cross} & \textbf{Ratio} & $\boldsymbol{t}$ & \textbf{Ratio} & $\boldsymbol{t}$ & \textbf{Ratio} & $\boldsymbol{t}$\\
+\midrule
+Russell 1000 iShares & 1,334 & 64 & 27 & 1,243 & 1,243 & 1.00 & 0.02 & 1.57 & 2.13$^{**}$ & 0.99 & $-$0.93 \\
+Russell 1000 Vanguard & 1,742 & 318 & 111 & 1,313 & 1,243 & 1.06 & 1.89$^{*}$ & 2.13 & 1.56 & 1.01 & 0.60 \\
+Russell 2000 iShares & 546 & 140 & 43 & 363 & 397 & 0.91 & $-$0.80 & $-$0.09 & $-$1.52 & 0.91 & $-$0.95 \\
+Russell 2000 Vanguard & 2,608 & 1,061 & 674 & 873 & 397 & 2.20 & 2.39$^{**}$ & 14.08 & 2.60$^{***}$ & 1.02 & 0.22 \\
+S\&P 500 iShares & 1,281 & 56 & 17 & 1,209 & 1,204 & 1.00 & 0.21 & 1.40 & 0.81 & 1.00 & 0.24 \\
+S\&P 500 Vanguard & 1,856 & 383 & 168 & 1,305 & 1,231 & 1.06 & 1.53 & 1.90 & 1.60 & 1.00 & $-$0.38 \\
+S\&P 500 SPDR & 1,697 & 308 & 136 & 1,253 & 1,251 & 1.00 & 0.07 & 0.83 & $-$0.84 & 1.00 & 0.34 \\
+S\&P MidCap 400 iShares & 395 & 116 & 43 & 236 & 260 & 0.91 & $-$1.18 & 0.47 & $-$0.36 & 0.94 & $-$1.22 \\
+S\&P MidCap 400 Vanguard & 2,247 & 933 & 361 & 953 & 390 & 2.44 & 3.36$^{***}$ & 4.86 & 3.62$^{***}$ & 1.18 & 2.21$^{**}$ \\
+S\&P MidCap 400 SPDR & 1,963 & 933 & 491 & 539 & 370 & 1.45 & 1.52 & 2.62 & 1.96$^{*}$ & 0.87 & $-$2.28$^{**}$ \\
+S\&P SmallCap 600 iShares & 1,274 & 333 & $-$78 & 1,019 & 243 & 4.19 & 1.03 & 2.92 & 0.86 & 0.86 & $-$1.54 \\
+S\&P SmallCap 600 Vanguard & 2,102 & 856 & 580 & 666 & 290 & 2.29 & 2.00$^{**}$ & 18.04 & 3.39$^{***}$ & 1.23 & 1.70$^{*}$ \\
+S\&P SmallCap 600 SPDR & 1,061 & 598 & 326 & 137 & 178 & 0.77 & $-$0.99 & 0.59 & $-$0.50 & 0.84 & $-$1.89$^{*}$ \\
+\bottomrule
+\end{tabularx}
+\end{adjustwidth}
+\end{table}

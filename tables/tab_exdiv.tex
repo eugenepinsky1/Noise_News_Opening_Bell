@@ -1,0 +1,29 @@
+\begin{table}[H]
+\caption{\XRev{Same-index results excluding dividend days. Baseline repeats Table~\ref{tab:same}. The second panel drops the trading day before, the day of, and the day after every dividend ex-date of any of the style funds tracking the same pair of indices, which removes 8--11\% of days. The third panel drops every day on which any of these funds has zero reported volume or a stale open, which removes 5--10\% of days. Own is $\rho(n_A, d_A)$, cross is $\rho(n_A, \bar d_B)$, $\hat\sigma_e$ is the square root of $\hat\sigma^2_e$ in bps, and IV is the slope with instrument $\bar n_B$. Significance from Newey--West ($10$ lags) $t$-statistics: $^{*}$ 10\%, $^{**}$ 5\%, $^{***}$ 1\%. Sample: 3 January 2011 to 25 September 2026, excluding 24 August 2015.}\label{tab:exdiv}}
+\begin{adjustwidth}{-\extralength}{0cm}
+\centering
+\color{RevisionMagenta}
+\footnotesize
+\begin{tabularx}{\fulllength}{lCCCCCCCCCC}
+\toprule
+ & \multicolumn{3}{c}{\textbf{Baseline}} & \multicolumn{4}{c}{\textbf{Excluding ex-dividend windows}} & \multicolumn{3}{c}{\textbf{Excl.\ zero-volume/stale days}}\\
+\cmidrule(lr){2-4}\cmidrule(lr){5-8}\cmidrule(lr){9-11}
+\textbf{Spread} & \textbf{Own} & \textbf{Cross} & $\boldsymbol{\hat\sigma_e}$ & \textbf{Own} & \textbf{Cross} & $\boldsymbol{\hat\sigma_e}$ & \textbf{IV} & \textbf{Own} & \textbf{Cross} & $\boldsymbol{\hat\sigma_e}$\\
+\midrule
+Russell 1000 iShares & $-$0.02 & 0.01 & 8.0 & $-$0.01 & 0.02 & 7.9$^{***}$ & 0.06 & $-$0.03 & 0.00 & 8.2$^{***}$ \\
+Russell 1000 Vanguard & $-$0.10 & 0.03 & 17.8 & $-$0.09 & 0.03 & 17.8$^{***}$ & 0.03 & $-$0.11 & 0.01 & 18.0$^{***}$ \\
+Russell 2000 iShares & 0.00 & 0.09 & 11.8 & 0.00 & 0.09 & 12.2$^{***}$ & 0.41$^{***}$ & 0.00 & 0.09 & 11.9$^{***}$ \\
+Russell 2000 Vanguard & $-$0.25 & 0.06 & 32.6 & $-$0.25 & 0.06 & 32.6$^{***}$ & 0.36$^{***}$ & $-$0.28 & 0.06 & 33.5$^{***}$ \\
+S\&P 500 iShares & $-$0.01 & 0.02 & 7.5 & $-$0.02 & 0.01 & 7.6$^{***}$ & 0.06 & $-$0.01 & 0.02 & 7.7$^{***}$ \\
+S\&P 500 Vanguard & $-$0.13 & 0.01 & 19.6 & $-$0.10 & 0.01 & 16.5$^{***}$ & 0.03 & $-$0.14 & 0.02 & 20.3$^{***}$ \\
+S\&P 500 SPDR & $-$0.10 & 0.03 & 17.5 & $-$0.10 & 0.03 & 17.9$^{***}$ & 0.00 & $-$0.10 & 0.03 & 17.9$^{***}$ \\
+S\&P MidCap 400 iShares & 0.00 & 0.12 & 10.8 & 0.01 & 0.12 & 10.5$^{***}$ & 0.55$^{***}$ & 0.01 & 0.12 & 10.6$^{***}$ \\
+S\&P MidCap 400 Vanguard & $-$0.32 & 0.04 & 30.5 & $-$0.32 & 0.04 & 30.7$^{***}$ & 0.13 & $-$0.34 & 0.05 & 31.1$^{***}$ \\
+S\&P MidCap 400 SPDR & $-$0.35 & 0.04 & 30.5 & $-$0.35 & 0.04 & 30.5$^{***}$ & 0.21$^{*}$ & $-$0.37 & 0.05 & 30.2$^{***}$ \\
+S\&P SmallCap 600 iShares & $-$0.18 & 0.04 & 18.3 & $-$0.14 & 0.05 & 17.0$^{***}$ & 0.53$^{*}$ & $-$0.18 & 0.04 & 18.8$^{***}$ \\
+S\&P SmallCap 600 Vanguard & $-$0.32 & 0.05 & 29.3 & $-$0.32 & 0.06 & 29.7$^{***}$ & 0.11 & $-$0.34 & 0.06 & 30.2$^{***}$ \\
+S\&P SmallCap 600 SPDR & $-$0.30 & 0.09 & 24.4 & $-$0.31 & 0.08 & 24.7$^{***}$ & 0.85$^{*}$ & $-$0.29 & 0.10 & 24.1$^{***}$ \\
+\bottomrule
+\end{tabularx}
+\end{adjustwidth}
+\end{table}

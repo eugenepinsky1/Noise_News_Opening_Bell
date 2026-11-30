@@ -1,0 +1,31 @@
+\begin{table}[H]
+\caption{\YRev{VaR backtests against own and sister targets. Exceedance rates (\%, average of long and short positions; nominal 1\%) of the raw and the opening-noise-corrected 99\% Gaussian VaR of spread $A$ (Table~\ref{tab:var}) against three outcomes: the fund's own reported overnight spread $n_A$, realized by a position traded at its own opening price; the average overnight spread of the same-index sisters $\bar n_B$; and the overnight spread $n_L$ of the least noisy sister. The sister targets share the efficient overnight spread of $A$ but not its opening error, and approximate the outcome of a position whose overnight value is marked at a noise-free price. Corr.+$\eta_B$ adds to the corrected variance the rolling noise variance of the target, $\widehat{\operatorname{Var}}(\bar n_B) - \widehat{\operatorname{Cov}}(n_A, \bar n_B)$, so that the VaR refers to the target's own distribution. Red is the percentage of position-years (calendar years 2012--2025 and January--September 2026) with ten or more exceedances, the red zone of the Basel traffic-light test. Evaluation from January 2012.}\label{tab:backtest}}
+\begin{adjustwidth}{-\extralength}{0cm}
+\centering
+\color{RevisionBlue}
+\footnotesize
+\begin{tabularx}{\fulllength}{lCCCCCCCCC}
+\toprule
+ & \multicolumn{2}{c}{\textbf{Target $\boldsymbol{n_A}$}} & \multicolumn{3}{c}{\textbf{Target $\boldsymbol{\bar n_B}$}} & \multicolumn{2}{c}{\textbf{Target $\boldsymbol{n_L}$}} & \multicolumn{2}{c}{\textbf{Red zone (\%)}}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-6}\cmidrule(lr){7-8}\cmidrule(lr){9-10}
+\textbf{Spread} & \textbf{Raw} & \textbf{Corr.} & \textbf{Raw} & \textbf{Corr.} & \textbf{Corr.+$\boldsymbol{\eta_B}$} & \textbf{Raw} & \textbf{Corr.} & \textbf{Raw vs.\ $\boldsymbol{n_A}$} & \textbf{Corr.+$\boldsymbol{\eta_B}$ vs.\ $\boldsymbol{\bar n_B}$}\\
+\midrule
+Russell 1000 iShares & 2.02 & 2.38 & 4.59 & 5.16 & 1.80 & 4.59 & 5.16 & 11 & 11 \\
+Russell 1000 Vanguard & 1.88 & 3.28 & 1.48 & 1.85 & 1.57 & 1.48 & 1.85 & 11 & 7 \\
+Russell 2000 iShares & 1.74 & 3.74 & 10.77 & 15.48 & 1.36 & 10.77 & 15.48 & 7 & 4 \\
+Russell 2000 Vanguard & 1.48 & 5.29 & 0.34 & 1.26 & 1.00 & 0.34 & 1.26 & 7 & 4 \\
+S\&P 500 iShares & 2.36 & 2.67 & 4.12 & 4.56 & 1.88 & 5.74 & 6.53 & 21 & 11 \\
+S\&P 500 Vanguard & 1.80 & 2.93 & 1.54 & 2.08 & 1.69 & 1.63 & 2.07 & 11 & 11 \\
+S\&P 500 SPDR & 1.81 & 3.17 & 1.38 & 1.94 & 1.63 & 1.46 & 1.92 & 11 & 7 \\
+S\&P MidCap 400 iShares & 1.67 & 5.89 & 6.41 & 12.77 & 1.50 & 9.44 & 15.36 & 4 & 4 \\
+S\&P MidCap 400 Vanguard & 1.66 & 5.64 & 0.35 & 2.09 & 0.93 & 0.30 & 1.53 & 0 & 0 \\
+S\&P MidCap 400 SPDR & 1.66 & 5.40 & 1.54 & 2.65 & 1.16 & 1.09 & 1.84 & 7 & 0 \\
+S\&P SmallCap 600 iShares & 1.46 & 7.19 & 4.90 & 10.53 & 1.35 & 5.91 & 11.85 & 7 & 0 \\
+S\&P SmallCap 600 Vanguard & 1.35 & 5.12 & 0.28 & 1.21 & 0.55 & 0.46 & 2.35 & 0 & 0 \\
+S\&P SmallCap 600 SPDR & 1.34 & 4.75 & 1.54 & 4.25 & 0.94 & 1.88 & 4.20 & 4 & 0 \\
+\midrule
+Average & 1.71 & 4.42 & 3.02 & 5.06 & 1.34 & 3.47 & 5.49 & 8 & 4 \\
+\bottomrule
+\end{tabularx}
+\end{adjustwidth}
+\end{table}

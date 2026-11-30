@@ -1,0 +1,31 @@
+\begin{table}[H]
+\caption{\XRev{Main same-index results with Yahoo and with Alpaca SIP opening prices, 2016--2023. Each pair of columns reports the statistic computed from session returns based on the Yahoo opens (Y) and on the Alpaca SIP opens (A); closing prices and dividend-adjusted closes are from Yahoo in both cases, so the comparison isolates the opening price. Own is $\rho(n_A, d_A)$, cross is $\rho(n_A, \bar d_B)$, $\hat\sigma_e$ is the square root of the opening-noise variance (bps), IV is the slope with instrument $\bar n_B$, and VaR is the overstatement of the 99\% overnight VaR by the raw relative to the opening-noise-corrected forecast, measured by the ratio of average VaRs (\%), with 250-day rolling forecasts evaluated from January 2017. Significance from Newey--West ($10$ lags) $t$-statistics: $^{*}$ 10\%, $^{**}$ 5\%, $^{***}$ 1\%. Sample: 4 January 2016 to 29 December 2023.}\label{tab:alpaca_tests}}
+\begin{adjustwidth}{-\extralength}{0cm}
+\centering
+\color{RevisionMagenta}
+\footnotesize
+\begin{tabularx}{\fulllength}{lCCCCCCCCCC}
+\toprule
+ & \multicolumn{2}{c}{\textbf{Own}} & \multicolumn{2}{c}{\textbf{Cross}} & \multicolumn{2}{c}{$\boldsymbol{\hat\sigma_e}$} & \multicolumn{2}{c}{\textbf{IV}} & \multicolumn{2}{c}{\textbf{VaR (\%)}}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}\cmidrule(lr){10-11}
+\textbf{Spread} & \textbf{Y} & \textbf{A} & \textbf{Y} & \textbf{A} & \textbf{Y} & \textbf{A} & \textbf{Y} & \textbf{A} & \textbf{Y} & \textbf{A}\\
+\midrule
+Russell 1000 iShares & 0.02 & 0.03 & 0.06 & 0.06 & 9.2$^{***}$ & 8.5$^{***}$ & 0.11 & 0.12$^{*}$ & 4 & 3 \\
+Russell 1000 Vanguard & 0.01 & 0.01 & 0.06 & 0.06 & 11.0$^{***}$ & 11.4$^{***}$ & 0.10 & 0.11 & 6 & 6 \\
+Russell 2000 iShares & 0.07 & 0.09 & 0.14 & 0.16 & 11.8$^{***}$ & 11.9$^{***}$ & 0.76$^{***}$ & 0.85$^{***}$ & 15 & 15 \\
+Russell 2000 Vanguard & $-$0.23 & $-$0.22 & 0.13 & 0.14 & 31.4$^{***}$ & 31.7$^{***}$ & 0.55$^{***}$ & 0.65$^{***}$ & 57 & 60 \\
+S\&P 500 iShares & 0.03 & 0.04 & 0.06 & 0.06 & 6.9$^{***}$ & 6.7$^{***}$ & 0.10 & 0.11 & 2 & 2 \\
+S\&P 500 Vanguard & 0.03 & 0.03 & 0.06 & 0.06 & 7.6$^{***}$ & 7.8$^{***}$ & 0.12$^{*}$ & 0.13$^{*}$ & 3 & 3 \\
+S\&P 500 SPDR & $-$0.01 & 0.00 & 0.06 & 0.06 & 12.4$^{***}$ & 12.0$^{***}$ & 0.10 & 0.10 & 8 & 7 \\
+S\&P 400 iShares & 0.13 & 0.14 & 0.21 & 0.23 & 9.0$^{***}$ & 9.2$^{***}$ & 0.91$^{***}$ & 0.85$^{***}$ & 19 & 16 \\
+S\&P 400 Vanguard & $-$0.23 & $-$0.22 & 0.19 & 0.18 & 26.6$^{***}$ & 26.0$^{***}$ & 0.71$^{***}$ & 0.77$^{***}$ & 66 & 63 \\
+S\&P 400 SPDR & $-$0.10 & $-$0.10 & 0.15 & 0.15 & 17.5$^{***}$ & 17.2$^{***}$ & 1.06$^{***}$ & 0.94$^{***}$ & 39 & 35 \\
+S\&P 600 iShares & $-$0.19 & $-$0.11 & 0.02 & 0.03 & 21.8$^{**}$ & 16.9$^{***}$ & 0.28 & 0.43$^{**}$ & 27 & 24 \\
+S\&P 600 Vanguard & $-$0.34 & $-$0.33 & 0.07 & 0.10 & 25.6$^{***}$ & 25.8$^{***}$ & $-$0.12 & 0.00 & 64 & 72 \\
+S\&P 600 SPDR & $-$0.08 & $-$0.08 & 0.13 & 0.16 & 14.4$^{***}$ & 15.4$^{***}$ & 1.41 & 1.61 & 37 & 45 \\
+\midrule
+Average & $-$0.07 & $-$0.06 & 0.10 & 0.11 & & & 0.47 & 0.51 & 27 & 27 \\
+\bottomrule
+\end{tabularx}
+\end{adjustwidth}
+\end{table}

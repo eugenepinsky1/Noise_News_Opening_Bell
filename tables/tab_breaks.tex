@@ -1,0 +1,38 @@
+\begin{table}[H]
+\caption{\ZRev{Structural-break tests. Sup-Wald statistics \citep{Andrews1993} for a single break in the mean of the daily cross-product series whose means are the noise variance $\hat\sigma^2_e$ (noise) and the cross covariance $\widehat{\operatorname{Cov}}(n_A, d_B)$ or $\widehat{\operatorname{Cov}}(n_A, \bar d_B)$ (cross), with Newey--West (10 lags) variances, candidate break dates every five trading days and 15\% trimming. Date is the estimated break date; Before and After are the noise standard deviations (bps, signed square roots) or the cross covariances (bps$^2$) on either side of it. Critical values for one restriction \citep{Andrews2003}: 7.12 (10\%, $^{*}$), 8.68 (5\%, $^{**}$), 12.16 (1\%, $^{***}$).}\label{tab:breaks}}
+\begin{adjustwidth}{-\extralength}{0cm}
+\centering
+\color{RevisionGreen}
+\footnotesize
+\begin{tabularx}{\fulllength}{lCcCCCcCC}
+\toprule
+ & \multicolumn{4}{c}{\textbf{Noise variance}} & \multicolumn{4}{c}{\textbf{Cross covariance}}\\
+\cmidrule(lr){2-5}\cmidrule(lr){6-9}
+\textbf{Spread} & \textbf{Sup-Wald} & \textbf{Date} & \textbf{Before} & \textbf{After} & \textbf{Sup-Wald} & \textbf{Date} & \textbf{Before} & \textbf{After}\\
+\midrule
+\multicolumn{9}{l}{\textit{Panel A: Russell and S\&P sister spreads, 2001--2026}} \\
+Russell 1000 & 12.1$^{**}$ & Apr 2020 & 23.6 & 3.2 & 2.8 & Jun 2005 & $-$172 & 5 \\
+S\&P 500 & 40.8$^{***}$ & Oct 2011 & 25.7 & $-$1.9 & 4.1 & Apr 2009 & 193 & $-$26 \\
+Russell Midcap & 18.9$^{***}$ & Oct 2015 & 28.4 & 11.0 & 7.0 & Mar 2020 & $-$84 & 304 \\
+S\&P 400 & 9.3$^{**}$ & Oct 2022 & 23.7 & 4.6 & 5.0 & Mar 2020 & $-$162 & 179 \\
+Russell 2000 & 30.1$^{***}$ & Oct 2008 & 37.0 & 9.0 & 10.1$^{**}$ & May 2020 & $-$91 & 254 \\
+S\&P 600 & 25.8$^{***}$ & Aug 2009 & 31.2 & 14.7 & 7.3$^{*}$ & Apr 2020 & $-$141 & 240 \\
+\midrule
+\multicolumn{9}{l}{\textit{Panel B: same-index spreads, 2011--2026}} \\
+Russell 1000 iShares & 13.5$^{***}$ & Jun 2014 & $-$4.0 & 9.3 & 1.2 & Apr 2021 & 103 & $-$111 \\
+Russell 1000 Vanguard & 29.4$^{***}$ & May 2016 & 27.3 & 9.8 & 6.6 & May 2013 & 299 & 22 \\
+Russell 2000 iShares & 3.0 & Mar 2020 & 9.3 & 14.6 & 6.4 & Mar 2020 & 1 & 328 \\
+Russell 2000 Vanguard & 13.4$^{***}$ & May 2023 & 34.4 & 24.8 & 6.0 & Dec 2022 & 231 & $-$44 \\
+S\&P 500 iShares & 9.0$^{**}$ & Mar 2014 & $-$3.9 & 8.6 & 1.2 & Apr 2021 & 103 & $-$97 \\
+S\&P 500 Vanguard & 10.2$^{**}$ & Jan 2024 & 21.7 & $-$7.1 & 2.0 & Apr 2021 & 122 & $-$136 \\
+S\&P 500 SPDR & 69.0$^{***}$ & Nov 2020 & 21.4 & 7.2 & 1.6 & Apr 2021 & 140 & $-$86 \\
+S\&P MidCap 400 iShares & 10.7$^{**}$ & May 2014 & 15.5 & 9.0 & 6.6 & Feb 2023 & 151 & 11 \\
+S\&P MidCap 400 Vanguard & 34.7$^{***}$ & Dec 2023 & 32.6 & 18.5 & 21.9$^{***}$ & Jul 2014 & $-$397 & 218 \\
+S\&P MidCap 400 SPDR & 35.7$^{***}$ & Aug 2018 & 42.6 & 10.3 & 3.4 & Mar 2020 & 11 & 186 \\
+S\&P SmallCap 600 iShares & 3.7 & Sep 2017 & 11.3 & 22.1 & 10.6$^{**}$ & May 2020 & $-$40 & 207 \\
+S\&P SmallCap 600 Vanguard & 47.7$^{***}$ & Jul 2023 & 31.9 & 14.8 & 2.5 & Sep 2021 & 140 & 31 \\
+S\&P SmallCap 600 SPDR & 49.8$^{***}$ & Mar 2023 & 27.4 & 8.9 & 1.6 & Mar 2020 & 83 & 183 \\
+\bottomrule
+\end{tabularx}
+\end{adjustwidth}
+\end{table}

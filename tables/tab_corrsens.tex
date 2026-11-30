@@ -1,0 +1,29 @@
+\begin{table}[H]
+\caption{\XRev{Sensitivity to correlated opening errors across funds. The opening errors of the funds tracking the same pair of style indices are assumed to have a common pairwise correlation $\rho_e$. The noise estimator then converges to $\sigma^2_{e,A} - \operatorname{Cov}(e_A, \bar e_B)$, and the IV slope of the efficient spreads is recovered from the sample moments as $(\widehat{\operatorname{Cov}}(d_A, \bar n_B) + \operatorname{Cov}(e_A, \bar e_B))/(\widehat{\operatorname{Cov}}(n_A, \bar n_B) - \operatorname{Cov}(e_A, \bar e_B))$ (Appendix~\ref{app:proofs}); the table reports the noise standard deviation $\sigma_{e,A}$ (bps) and the IV slope implied by the sample moments of Table~\ref{tab:same} under each value of $\rho_e$, solving jointly for the funds of each index. Overstatement is $\sqrt{\operatorname{Var}(n_A)/(\operatorname{Var}(n_A) - \sigma^2_{e,A})} - 1$, the full-sample analogue of the VaR overstatement in Table~\ref{tab:var}, in percent. Max.\ $\rho_e$ is the largest correlation, in steps of 0.005, for which the implied efficient overnight and intraday variances remain positive and the implied efficient covariance $\operatorname{Cov}(n^*_A, \bar n^*_B)$ remains above a quarter of its sample value; larger correlations are inconsistent with the sample moments, and n.a.\ marks values of $\rho_e$ above this bound. Break-even $\rho_e$ is the (negative) correlation at which the implied IV slope falls to zero, or to the OLS slope of Table~\ref{tab:same}, that is, the correlation needed for the efficient spread to show no continuation, or the full measured reversal; --: not reached for any $\rho_e \geq -0.95$.}\label{tab:corrsens}}
+\begin{adjustwidth}{-\extralength}{0cm}
+\centering
+\color{RevisionMagenta}
+\footnotesize
+\begin{tabularx}{\fulllength}{lCCCCCCCCCCC}
+\toprule
+ & \multicolumn{3}{c}{$\boldsymbol{\sigma_{e,A}}$\textbf{ (bps)}} & \multicolumn{3}{c}{\textbf{IV slope}} & \multicolumn{2}{c}{\textbf{Overstatement (\%)}} & & \multicolumn{2}{c}{\textbf{Break-even $\boldsymbol{\rho_e}$}}\\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(lr){8-9}\cmidrule(lr){11-12}
+\textbf{Spread} & $\boldsymbol{\rho_e{=}{-}0.25}$ & $\boldsymbol{0}$ & $\boldsymbol{0.25}$ & $\boldsymbol{{-}0.25}$ & $\boldsymbol{0}$ & $\boldsymbol{0.25}$ & $\boldsymbol{0}$ & $\boldsymbol{0.25}$ & \textbf{Max.\ $\boldsymbol{\rho_e}$} & \textbf{IV = 0} & \textbf{IV = OLS}\\
+\midrule
+Russell 1000 iShares & 6.2 & 8.0 & 10.8 & 0.03 & 0.05 & 0.10 & 3 & 5 & 0.83 & -- & -- \\
+Russell 1000 Vanguard & 17.1 & 17.8 & 19.2 & 0.00 & 0.02 & 0.07 & 11 & 13 & 0.83 & $-$0.29 & -- \\
+Russell 2000 iShares & 8.5 & 11.8 & 16.9 & 0.21 & 0.42 & 1.25 & 16 & 45 & 0.39 & -- & -- \\
+Russell 2000 Vanguard & 31.5 & 32.6 & 34.8 & 0.15 & 0.34 & 1.13 & 30 & 37 & 0.39 & -- & -- \\
+S\&P 500 iShares & 5.6 & 7.5 & 10.5 & 0.04 & 0.06 & 0.11 & 2 & 5 & 0.80 & -- & -- \\
+S\&P 500 Vanguard & 18.3 & 19.6 & 21.5 & 0.00 & 0.04 & 0.11 & 12 & 15 & 0.79 & $-$0.23 & -- \\
+S\&P 500 SPDR & 16.1 & 17.5 & 19.7 & $-$0.03 & 0.01 & 0.08 & 11 & 14 & 0.79 & $-$0.06 & -- \\
+S\&P MidCap 400 iShares & 7.8 & 10.8 & 15.8 & 0.30 & 0.58 & 2.25 & 19 & 65 & 0.32 & -- & -- \\
+S\&P MidCap 400 Vanguard & 28.4 & 30.5 & 33.8 & $-$0.13 & 0.15 & 1.49 & 31 & 43 & 0.32 & $-$0.10 & -- \\
+S\&P MidCap 400 SPDR & 28.4 & 30.5 & 33.8 & $-$0.11 & 0.19 & 1.75 & 38 & 55 & 0.30 & $-$0.13 & -- \\
+S\&P SmallCap 600 iShares & 15.5 & 18.3 & 22.4 & 0.07 & 0.48 & 3.97 & 16 & 29 & 0.26 & $-$0.34 & -- \\
+S\&P SmallCap 600 Vanguard & 27.0 & 29.3 & 32.6 & $-$0.25 & 0.08 & 2.71 & 30 & 42 & 0.26 & $-$0.04 & $-$0.45 \\
+S\&P SmallCap 600 SPDR & 21.9 & 24.4 & n.a. & 0.11 & 0.84 & n.a. & 51 & n.a. & 0.18 & $-$0.35 & -- \\
+\bottomrule
+\end{tabularx}
+\end{adjustwidth}
+\end{table}

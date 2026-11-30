@@ -1,0 +1,38 @@
+\begin{table}[H]
+\caption{\ZRev{Calm and stressed markets. A day is stressed if the annualized volatility of the daily S\&P 500 ETF (IVV) return over the previous 21 trading days exceeds the 80th percentile of its distribution over the sample (20.5\% in Panel A and 18.6\% in Panel B), which uses only information available before the open; all other days are calm. Own is $\rho(n_A, d_A)$, cross is $\rho(n_A, d_B)$ or $\rho(n_A, \bar d_B)$, and $\hat\sigma_e$ is the square root of the noise variance estimate (bps). Stars on correlations refer to the Newey--West $t$-statistic of the corresponding covariance; $t$(diff.) is the Newey--West $t$-statistic for the difference in $\hat\sigma^2_e$ between stressed and calm days. Crisis windows are 1 September 2008 to 30 June 2009 and 15 February to 30 June 2020 in Panel A, and 15 February to 30 June 2020 in Panel B. Significance from Newey--West ($10$ lags) $t$-statistics: $^{*}$ 10\%, $^{**}$ 5\%, $^{***}$ 1\%.}\label{tab:stress}}
+\begin{adjustwidth}{-\extralength}{0cm}
+\centering
+\color{RevisionGreen}
+\footnotesize
+\begin{tabularx}{\fulllength}{lCCCCCCCCC}
+\toprule
+ & \multicolumn{3}{c}{\textbf{Calm}} & \multicolumn{3}{c}{\textbf{Stressed}} & & \multicolumn{2}{c}{\textbf{Crisis windows}}\\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(lr){9-10}
+\textbf{Spread} & \textbf{Own} & \textbf{Cross} & $\boldsymbol{\hat\sigma_e}$ & \textbf{Own} & \textbf{Cross} & $\boldsymbol{\hat\sigma_e}$ & $\boldsymbol{t}$\textbf{(diff.)} & \textbf{Own} & \textbf{Cross}\\
+\midrule
+\multicolumn{10}{l}{\textit{Panel A: Russell and S\&P sister spreads, 2001--2026}} \\
+Russell 1000 & $-$0.23$^{***}$ & $-$0.03 & 19.8 & $-$0.11$^{**}$ & 0.03 & 22.8 & 0.76 & $-$0.10 & 0.06 \\
+S\&P 500 & $-$0.11$^{***}$ & 0.00 & 13.2 & $-$0.12$^{**}$ & 0.06 & 24.8 & 3.25$^{***}$ & $-$0.09 & 0.11$^{*}$ \\
+Russell Midcap & $-$0.17$^{***}$ & 0.07$^{***}$ & 18.9 & $-$0.29$^{***}$ & $-$0.07 & 33.2 & 1.95$^{*}$ & $-$0.38$^{**}$ & $-$0.20 \\
+S\&P 400 & $-$0.26$^{***}$ & 0.01 & 15.8 & $-$0.49 & $-$0.09 & 37.4 & 1.60 & $-$0.63 & $-$0.21 \\
+Russell 2000 & $-$0.26$^{***}$ & $-$0.01 & 19.3 & $-$0.19$^{***}$ & 0.01 & 27.2 & 1.55 & $-$0.15 & $-$0.08 \\
+S\&P 600 & $-$0.30$^{***}$ & 0.01 & 16.5 & $-$0.33$^{***}$ & $-$0.05 & 34.6 & 3.42$^{***}$ & $-$0.32$^{**}$ & $-$0.13 \\
+\midrule
+\multicolumn{10}{l}{\textit{Panel B: same-index spreads, 2011--2026}} \\
+Russell 1000 iShares & 0.00 & 0.02 & 6.6 & $-$0.04 & 0.00 & 12.3 & 1.65$^{*}$ & $-$0.13 & $-$0.10 \\
+Russell 1000 Vanguard & $-$0.09$^{**}$ & 0.03 & 15.7 & $-$0.12$^{*}$ & 0.02 & 24.4 & 1.83$^{*}$ & $-$0.16 & $-$0.09 \\
+Russell 2000 iShares & $-$0.01 & 0.08$^{***}$ & 10.3 & 0.01 & 0.10 & 16.7 & 1.83$^{*}$ & $-$0.01 & 0.12 \\
+Russell 2000 Vanguard & $-$0.27$^{***}$ & 0.08$^{***}$ & 28.7 & $-$0.24$^{***}$ & 0.03 & 44.8 & 2.54$^{**}$ & $-$0.44 & 0.04 \\
+S\&P 500 iShares & 0.00 & 0.02 & 5.7 & $-$0.03 & 0.01 & 12.1 & 1.28 & $-$0.10 & $-$0.05 \\
+S\&P 500 Vanguard & $-$0.11$^{***}$ & 0.02 & 15.8 & $-$0.18 & 0.01 & 30.2 & 1.01 & $-$0.09 & $-$0.08 \\
+S\&P 500 SPDR & $-$0.10$^{***}$ & 0.03 & 16.2 & $-$0.10$^{*}$ & 0.03 & 22.2 & 2.08$^{**}$ & $-$0.12 & $-$0.01 \\
+S\&P MidCap 400 iShares & $-$0.03 & 0.10$^{***}$ & 10.3 & 0.09 & 0.17$^{***}$ & 12.2 & 0.82 & 0.18$^{**}$ & 0.27$^{**}$ \\
+S\&P MidCap 400 Vanguard & $-$0.36$^{***}$ & 0.01 & 27.3 & $-$0.26$^{***}$ & 0.08 & 41.1 & 2.85$^{***}$ & $-$0.07 & 0.26$^{*}$ \\
+S\&P MidCap 400 SPDR & $-$0.39$^{***}$ & 0.03 & 28.1 & $-$0.29$^{**}$ & 0.07 & 38.9 & 1.13 & 0.10 & 0.15 \\
+S\&P SmallCap 600 iShares & $-$0.14$^{***}$ & 0.11$^{***}$ & 12.9 & $-$0.23 & 0.00 & 31.5 & 1.59 & $-$0.29 & $-$0.05 \\
+S\&P SmallCap 600 Vanguard & $-$0.30$^{***}$ & 0.07$^{***}$ & 25.6 & $-$0.34$^{***}$ & 0.03 & 40.8 & 2.47$^{**}$ & $-$0.38 & 0.04 \\
+S\&P SmallCap 600 SPDR & $-$0.38$^{***}$ & 0.07$^{***}$ & 23.2 & $-$0.17$^{**}$ & 0.13$^{**}$ & 28.8 & 1.32 & $-$0.04 & 0.19 \\
+\bottomrule
+\end{tabularx}
+\end{adjustwidth}
+\end{table}

@@ -1,0 +1,36 @@
+\begin{table}[H]
+\caption{\XRev{Instrument relevance and weak-instrument-robust inference. First stage is the slope of the overnight spread $n_A$ on the instrument, the sister overnight spread $n_B$ (Panel A) or the average same-index sister overnight spread $\bar n_B$ (Panel B). Eff.\ $F$ is the heteroskedasticity- and autocorrelation-robust first-stage $F$-statistic, which for a single instrument equals the effective $F$ of \citet{MontielOleaPflueger2013}; Min.\ $F$ is its smallest value across the subperiods of Tables~\ref{tab:sub} and~\ref{tab:samesub}. Partial $R^2$ is the squared correlation between $n_A$ and the instrument. AR 95\% is the set of slopes $b_0$ not rejected at the 5\% level by the Anderson--Rubin test of $\operatorname{Cov}(z_t, d_{A,t} - b_0 n_{A,t}) = 0$ with Newey--West (10 lags) standard errors, evaluated on a grid from $-3$ to $4$; $^{\dagger}$ the set reaches the edge of the grid. The 10\% \citet{StockYogo2005} threshold for a single instrument is $F = 16.4$, and the rule-of-thumb threshold is 10.}\label{tab:ivdiag}}
+\begin{adjustwidth}{-\extralength}{0cm}
+\centering
+\color{RevisionMagenta}
+\footnotesize
+\begin{tabularx}{\fulllength}{lCCCCCc}
+\toprule
+\textbf{Spread} & \textbf{First stage} & \textbf{Eff.\ $\boldsymbol{F}$} & \textbf{Min.\ $\boldsymbol{F}$} & \textbf{Partial $\boldsymbol{R^2}$} & \textbf{IV slope} & \textbf{AR 95\%}\\
+\midrule
+\multicolumn{7}{l}{\textit{Panel A: Russell and S\&P sister spreads, 2001--2026}} \\
+Russell 1000 & 0.67 & 305 & 15 & 0.38 & 0.05 & [$-$0.08, 0.20] \\
+S\&P 500 & 0.56 & 164 & 5 & 0.38 & $-$0.03 & [$-$0.15, 0.11] \\
+Russell Midcap & 0.34 & 101 & 3 & 0.08 & $-$0.22 & [$-$0.56, 0.83] \\
+S\&P 400 & 0.24 & 14 & 1 & 0.08 & 0.05 & [$-$0.31, 1.16] \\
+Russell 2000 & 0.15 & 11 & 1 & 0.03 & $-$0.22 & [$-$0.96, 1.12] \\
+S\&P 600 & 0.18 & 26 & 1 & 0.03 & $-$0.02 & [$-$0.39, 0.50] \\
+\midrule
+\multicolumn{7}{l}{\textit{Panel B: same-index spreads, 2011--2026}} \\
+Russell 1000 iShares & 0.71 & 382 & 15 & 0.66 & 0.05 & [$-$0.06, 0.18] \\
+Russell 1000 Vanguard & 0.93 & 4,106 & 68 & 0.66 & 0.02 & [$-$0.10, 0.15] \\
+Russell 2000 iShares & 0.15 & 40 & 13 & 0.11 & 0.42 & [0.13, 0.72] \\
+Russell 2000 Vanguard & 0.73 & 409 & 12 & 0.11 & 0.34 & [0.10, 0.56] \\
+S\&P 500 iShares & 0.79 & 490 & 15 & 0.74 & 0.06 & [$-$0.05, 0.18] \\
+S\&P 500 Vanguard & 0.91 & 4,713 & 51 & 0.60 & 0.04 & [$-$0.07, 0.15] \\
+S\&P 500 SPDR & 0.91 & 1,240 & 30 & 0.67 & 0.01 & [$-$0.09, 0.12] \\
+S\&P MidCap 400 iShares & 0.20 & 41 & 1 & 0.13 & 0.58 & [0.32, 0.86] \\
+S\&P MidCap 400 Vanguard & 0.55 & 152 & 30 & 0.10 & 0.15 & [$-$0.04, 0.37] \\
+S\&P MidCap 400 SPDR & 0.46 & 89 & 7 & 0.09 & 0.19 & [$-$0.02, 0.45] \\
+S\&P SmallCap 600 iShares & 0.27 & 8 & 1 & 0.05 & 0.48 & [0.14, 2.08] \\
+S\&P SmallCap 600 Vanguard & 0.45 & 50 & 1 & 0.06 & 0.08 & [$-$0.29, 1.77] \\
+S\&P SmallCap 600 SPDR & 0.17 & 5 & 1 & 0.03 & 0.84 & [0.13, 2.14] \\
+\bottomrule
+\end{tabularx}
+\end{adjustwidth}
+\end{table}

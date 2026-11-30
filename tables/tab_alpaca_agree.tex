@@ -1,0 +1,31 @@
+\begin{table}[H]
+\caption{\XRev{Agreement between the Yahoo Finance and the Alpaca SIP opening prices. Alpaca opens are daily opening prices from the consolidated (SIP) feed of the Alpaca Market Data API, put on the split-adjusted basis of the Yahoo data by removing the 26 share splits that the raw Alpaca prices contain (identified as integer steps in the ratio of the two series). Same cent is the percentage of fund-days on which the two opens agree to within rounding to the cent; $\leq 5$ bps and $> 25$ bps are the percentages of fund-days with an absolute difference of at most 5 bps and of more than 25 bps; Mean, s.d.\ and 99th pct.\ are the mean absolute difference, the standard deviation of the difference and the 99th percentile of the absolute difference, in bps. Extreme-open days are fund-days on which the Yahoo open equals the day's high or low. All 41 funds, 4 January 2016 to 29 December 2023.}\label{tab:alpaca_agree}}
+\centering
+\color{RevisionMagenta}
+\footnotesize
+\begin{tabularx}{\textwidth}{lCCCCCCC}
+\toprule
+ & & & \multicolumn{2}{c}{\textbf{Absolute difference}} & \multicolumn{3}{c}{\textbf{Difference (bps)}}\\
+\cmidrule(lr){4-5}\cmidrule(lr){6-8}
+\textbf{Funds / year} & \textbf{Fund-days} & \textbf{Same cent (\%)} & $\boldsymbol{\leq 5}$\textbf{ bps (\%)} & $\boldsymbol{> 25}$\textbf{ bps (\%)} & \textbf{Mean} & \textbf{s.d.} & \textbf{99th pct.}\\
+\midrule
+iShares & 36,216 & 97.5 & 99.0 & 0.22 & 0.23 & 3.3 & 4.9 \\
+Vanguard & 30,180 & 99.2 & 99.6 & 0.15 & 0.14 & 2.9 & 0.5 \\
+SPDR & 16,096 & 98.4 & 99.2 & 0.21 & 0.18 & 2.8 & 2.4 \\
+\midrule
+2016 & 10,332 & 97.2 & 98.9 & 0.31 & 0.28 & 3.2 & 5.4 \\
+2017 & 10,291 & 97.3 & 98.6 & 0.53 & 0.37 & 3.7 & 12.0 \\
+2018 & 10,291 & 99.2 & 99.6 & 0.15 & 0.16 & 3.5 & 0.3 \\
+2019 & 10,332 & 98.2 & 99.4 & 0.06 & 0.10 & 1.3 & 2.4 \\
+2020 & 10,373 & 95.8 & 98.0 & 0.43 & 0.50 & 5.8 & 11.0 \\
+2021 & 10,332 & 98.7 & 99.4 & 0.04 & 0.09 & 1.1 & 1.6 \\
+2022 & 10,291 & 100.0 & 100.0 & 0.01 & 0.02 & 1.9 & 0.1 \\
+2023 & 10,250 & 100.0 & 100.0 & 0.00 & 0.00 & 0.1 & 0.0 \\
+\midrule
+Extreme-open days & 14,332 & 99.0 & 99.3 & 0.33 & 0.29 & 5.0 & 0.8 \\
+Other days & 68,160 & 98.1 & 99.2 & 0.16 & 0.17 & 2.5 & 2.8 \\
+\midrule
+All & 82,492 & 98.3 & 99.3 & 0.19 & 0.19 & 3.1 & 2.6 \\
+\bottomrule
+\end{tabularx}
+\end{table}
